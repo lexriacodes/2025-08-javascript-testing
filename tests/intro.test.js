@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { max } from "../src/intro";
+import { fizzBuzz, max } from "../src/intro";
 
 describe("max", () => {
   it("should return the first arg if it is greater", () => {
@@ -16,5 +16,19 @@ describe("max", () => {
 
   it("should return the first arg if arguments are equal", () => {
     expect(max(1, 1)).toBe(1);
+  });
+});
+
+describe("fizzBuzz", () => {
+  it("should return FizzBuzz if arg is divisible by 3 and 5", () => {
+    expect(fizzBuzz(15)).toBe("FizzBuzz");
+  });
+
+  it("should return Fizz if arg is divisible by 3", () => {
+    expect(fizzBuzz(12)).toBe("Fizz");
+  });
+
+  it("should return Buzz if arg is divisible by 5", () => {
+    expect(fizzBuzz(10)).toBe("Buzz");
   });
 });
